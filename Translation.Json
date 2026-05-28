@@ -6,8 +6,8 @@
             "hello": "Hello World",
             "welcome": "Welcome to the App",
             "mandatory": "This field is required"
-        }
-    },
+        },
+    
     {
         "locale": "fr-FR",
         "isRightToLeft": false,
@@ -16,5 +16,5 @@
             "welcome": "Bienvenue dans l'application",
             "mandatory": "Ce champ est obligatoire"
         }
-    }
+    
 ]
